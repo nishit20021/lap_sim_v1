@@ -1,5 +1,5 @@
 %% Closed 2D Formula Student Circuit Definition & Plot (ckt.m)
-clear; clc;
+%clear; clc;
 
 ds = 0.2;  % Distance step (m)
 
@@ -44,4 +44,4 @@ axis equal; grid on;
 xlabel('X (m)');
 ylabel('Y (m)');
 title('Closed 2D Formula Student Circuit');
-legend('Track Centreline', 'Start / Finish', 'Direction', 'Location', 'best');
+legend({'Track Centreline', 'Start / Finish', 'Direction'}, 'Location', 'best');
